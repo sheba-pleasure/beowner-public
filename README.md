@@ -2,23 +2,23 @@
 
 **Создать имя — только начало. / Creating a name is only the beginning.**
 
-BEOWNER — ранний legaltech-проект на пересечении интеллектуальной собственности и технологий. Мы исследуем, как связать сведения о товарных знаках, доменах и спорах, сохраняя основания каждого наблюдения.
+BEOWNER — legaltech-проект для проверки брендов. Домен, товарный знак, судебные источники и история сайта связаны в одной карте проверки. Результаты и ссылки можно собрать в досье.
 
-Первая версия уже работает. Открыты к разговору с инвесторами и стратегическими партнёрами — о продукте, его развитии и возможном участии.
+Первая версия работает. Покажем продукт и обсудим развитие с инвесторами и партнёрами. Детали — лично.
 
 [О проекте](https://sheba-pleasure.github.io/beowner-public/ru/) · [Инвесторам и партнёрам](https://sheba-pleasure.github.io/beowner-public/ru/investors/)
 
 Обсудить проект в Telegram: [@ablitarated](https://t.me/ablitarated).
 
-BEOWNER is an early legaltech project exploring the records behind a brand: trademarks, domains and disputes, connected to the sources behind each observation.
+BEOWNER is a legaltech project for brand research. Domain checks, trademark records, dispute sources and website history come together in one research map. Results and source links can be exported in a report.
 
-An initial MVP is working. We welcome conversations with investors and strategic partners about the product, its direction and ways to get involved.
+The first version is working. We can show you the product and discuss its development with investors and partners. Further details are available in a direct conversation.
 
 [Explore the project](https://sheba-pleasure.github.io/beowner-public/en/) · [For investors and partners](https://sheba-pleasure.github.io/beowner-public/en/investors/)
 
 Discuss the project on Telegram: [@ablitarated](https://t.me/ablitarated).
 
-This repository contains the public presentation. Examples are illustrative. Product capabilities and the commercial model are still developing.
+This repository contains the public presentation of BEOWNER.
 
 Build the static presentation with Node.js 22+: `npm run build`, then `npm test`. GitHub Pages serves the reviewed `docs/` directory. There are no runtime dependencies, forms or payment flows here.
 
