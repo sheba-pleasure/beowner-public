@@ -8,6 +8,14 @@ const root=fileURLToPath(new URL('../',import.meta.url));
 const docs=resolve(root,'docs');
 const config=JSON.parse(await readFile(resolve(root,'site.config.json'),'utf8'));
 const base=new URL(config.baseUrl);
+const verification=config.verification === undefined ? {} : config.verification;
+const verificationNames={google:'google-site-verification',yandex:'yandex-verification'};
+const invalidVerificationChars={google:/[^A-Za-z0-9_-]/,yandex:/[^A-Fa-f0-9]/};
+assert.ok(verification && typeof verification==='object' && !Array.isArray(verification),'verification must be an object');
+for(const [provider,value] of Object.entries(verification)){
+  assert.ok(Object.hasOwn(verificationNames,provider),'Unsupported verification provider');
+  assert.ok(typeof value==='string' && value.length>0 && value.length<=256 && !invalidVerificationChars[provider].test(value),'Invalid verification token format');
+}
 async function walk(dir){return (await Promise.all((await readdir(dir,{withFileTypes:true})).map(x=>x.isDirectory()?walk(join(dir,x.name)):join(dir,x.name)))).flat();}
 const files=await walk(docs);
 const pages=files.filter(f=>f.endsWith('.html'));
@@ -16,6 +24,12 @@ const toFile=u=>{assert.equal(u.origin,base.origin);assert.ok(u.pathname.startsW
 for(const file of pages){
   const html=await readFile(file,'utf8');
   assert.match(html,/^<!doctype html>/i);
+  const head=html.match(/<head>([\s\S]*?)<\/head>/i)?.[1];
+  assert.ok(head,`${file}: head element`);
+  const verificationTags=[...html.matchAll(/<meta\b[^>]*\bname=["'](?:google-site-verification|yandex-verification)["'][^>]*>/gi)].map(([tag])=>tag);
+  const expectedVerificationTags=file===join(docs,'index.html') ? Object.entries(verification).map(([provider,value])=>`<meta name="${verificationNames[provider]}" content="${value}">`) : [];
+  assert.ok(verificationTags.length===expectedVerificationTags.length && verificationTags.every((tag,i)=>tag===expectedVerificationTags[i]),`${file}: exact verification tags only on root page`);
+  for(const tag of verificationTags) assert.ok(head.includes(tag),`${file}: verification tag must be inside head`);
   assert.equal((html.match(/<h1(?:\s|>)/g)||[]).length,1,`${file}: one H1`);
   assert.equal((html.match(/<main(?:\s|>)/g)||[]).length,1,`${file}: one main`);
   assert.doesNotMatch(html,/<(?:iframe|form)\b|\son\w+=|<script(?! type="application\/ld\+json")/i,`${file}: static surface only`);

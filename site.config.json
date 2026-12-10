@@ -1,6 +1,9 @@
 {
   "baseUrl": "https://sheba-pleasure.github.io/beowner-public/",
   "repository": "https://github.com/sheba-pleasure/beowner-public",
+  "verification": {
+    "google": "o9mhViwwrlrnEYejtYtxCA4MN2iEXdbi1zEJ-0cL9kU"
+  },
   "contact": {
     "url": "https://t.me/ablitarated",
     "label": "Telegram: @ablitarated"
