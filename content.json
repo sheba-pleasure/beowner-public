@@ -1,0 +1,302 @@
+{
+  "ru": {
+    "pages": {
+      "home": {
+        "title": "BEOWNER — исследование прав на бренд",
+        "description": "BEOWNER — ранний legaltech-проект для исследования прав на бренд: домены, товарные знаки, сведения о спорах и архивные ссылки.",
+        "eyebrow": "BEOWNER · Legaltech · Ранний MVP",
+        "h1": "Что стоит за владением брендом",
+        "lead": "Исследование начинается с имени. Затем появляются домены, товарные знаки и сведения о спорах. BEOWNER — ранний MVP, в котором мы изучаем, как связать эти сведения и сохранить связь с их источниками.",
+        "sections": [
+          {
+            "heading": "Одно название. Несколько историй.",
+            "paragraphs": [
+              "Запись о товарном знаке, сведения о домене и материалы спора могут относиться к разным людям, компаниям и периодам. Чтобы разобраться в истории бренда, нужно сопоставить эти записи и понять, какие вопросы они оставляют открытыми.",
+              "BEOWNER развивается вокруг этой задачи: сделать ход исследования понятнее и помочь вернуться к источнику каждого наблюдения."
+            ]
+          },
+          {
+            "heading": "Из чего складывается исследование",
+            "paragraphs": [],
+            "items": [
+              {
+                "title": "Домены",
+                "text": "Сведения о доменном имени и ссылки, с которых можно начать изучение сайта и его истории."
+              },
+              {
+                "title": "Товарные знаки",
+                "text": "Записи и исходные данные для работы с обозначением, указанным правообладателем и статусом регистрации."
+              },
+              {
+                "title": "Споры и судебные материалы",
+                "text": "Сведения, которые предстоит сопоставить с участниками, предметом спора и датами."
+              },
+              {
+                "title": "Архивные ссылки",
+                "text": "Ещё одна возможность обратиться к истории сайта и проверить доступные сохранённые страницы."
+              }
+            ]
+          },
+          {
+            "heading": "Проект на ранней стадии",
+            "paragraphs": [
+              "Сейчас мы формируем подход к работе со сведениями о бренде. Нас интересует, какие связи действительно помогают специалисту и как показать результат так, чтобы основания и открытые вопросы оставались видны.",
+              "Готовы обсудить текущую версию и направление развития с инвесторами и партнёрами."
+            ]
+          }
+        ],
+        "ctaLabel": "Обсудить BEOWNER"
+      },
+      "approach": {
+        "title": "Проверка товарного знака и домена — подход BEOWNER",
+        "description": "Подход BEOWNER к проверке товарного знака и домена: источники, связи и вопросы для дальнейшего исследования. Пример на вымышленных данных.",
+        "eyebrow": "Подход BEOWNER",
+        "h1": "С чего начать проверку товарного знака и домена",
+        "lead": "Показываем, с каких сведений начать проверку товарного знака и домена и как перейти к источникам. На вымышленном примере разбираем связи между записями и вопросы, которые важно сохранить.",
+        "sections": [
+          {
+            "heading": "Сначала — исходный вопрос",
+            "paragraphs": [
+              "Исследование может начаться с названия бренда, домена или известного номера товарного знака. Важно сохранить исходные данные и не потерять вопрос, ради которого их собирают."
+            ],
+            "items": [
+              {
+                "title": "Указать источник",
+                "text": "Сведения сохраняют смысл вместе со ссылкой, датой и контекстом, в котором они получены."
+              },
+              {
+                "title": "Сопоставить записи",
+                "text": "Имена, обозначения и даты дают точки для сравнения. Обнаруженную связь нужно проверить по материалам источника."
+              },
+              {
+                "title": "Зафиксировать следующий вопрос",
+                "text": "Результат исследования может быть конкретным: найти документ, уточнить участника или проверить запись в реестре."
+              }
+            ]
+          },
+          {
+            "heading": "Вымышленный пример: название совпало",
+            "paragraphs": [
+              "Все сведения в этом примере придуманы. Они не описывают реальный бренд, домен, компанию или спор.",
+              "Представим, что в учебном наборе запись о товарном знаке указывает одну компанию, сведения о домене — другую, а сохранённая страница содержит похожее название. В отдельном материале спора встречается ещё один участник.",
+              "Здесь возникают вопросы для дальнейшей работы: совпадают ли обозначения, к каким датам относятся сведения, кто указан в каждом источнике и чем подтверждается связь между записями. Именно такой ход исследования мы хотим сделать наглядным."
+            ]
+          },
+          {
+            "heading": "История сайта — ещё один источник вопросов",
+            "paragraphs": [
+              "Архивная ссылка позволяет обратиться к доступной сохранённой странице. Её содержание и дату нужно проверять в самом архиве; история сохранений может быть неполной.",
+              "Такой материал помогает сформулировать наблюдение о странице и выбрать следующий шаг исследования. Его значение для конкретного спора требует отдельной оценки."
+            ]
+          },
+          {
+            "heading": "Что делает исследование полезным",
+            "paragraphs": [
+              "Читатель должен понимать, где находится исходная запись, как возникло наблюдение и какие сведения ещё предстоит проверить. Для BEOWNER это ориентир дальнейшего развития.",
+              "Приглашаем обсудить этот подход и задачи, в которых он может оказаться полезен."
+            ]
+          }
+        ],
+        "ctaLabel": "Обсудить подход"
+      },
+      "investors": {
+        "title": "BEOWNER — legaltech-проект для инвесторов и партнёров",
+        "description": "BEOWNER на стадии раннего MVP: продуктовая гипотеза, вопросы развития и приглашение к разговору с инвесторами и партнёрами.",
+        "eyebrow": "Инвесторам и партнёрам",
+        "h1": "BEOWNER: проект и направление развития",
+        "lead": "Мы развиваем ранний MVP для исследования прав на бренд. В центре проекта — работа с доменами, товарными знаками, сведениями о спорах и источниками, которые помогают разобраться в их связях.",
+        "sections": [
+          {
+            "heading": "Что уже есть в MVP",
+            "paragraphs": [
+              "В текущей версии связаны два сценария: проверка домена и ручная сверка товарного знака по официальным реестрам. Интерактивная карта показывает пункты исследования, наблюдения и открытые вопросы. Также есть раздел для судебных материалов и архивные ссылки для изучения истории сайта."
+            ]
+          },
+          {
+            "heading": "Продуктовая гипотеза",
+            "paragraphs": [
+              "При исследовании бренда специалисту приходится переходить между разными записями и материалами. Мы предполагаем, что связное представление этих сведений может упростить работу: сохранить основания наблюдений и сделать следующие вопросы понятнее.",
+              "BEOWNER — способ проверить эту гипотезу на уровне продукта."
+            ]
+          },
+          {
+            "heading": "Что важно выяснить дальше",
+            "paragraphs": [],
+            "items": [
+              {
+                "title": "Для кого задача особенно важна",
+                "text": "В каких профессиональных ситуациях исследование бренда повторяется и требует системной работы с источниками."
+              },
+              {
+                "title": "Какой результат действительно полезен",
+                "text": "Какие связи, пояснения и ссылки помогают пользователю продолжить исследование и проверить наблюдения."
+              },
+              {
+                "title": "Как может работать коммерческая модель",
+                "text": "Рассматриваем подписку или оплату отдельных проверок как возможные варианты развития. Состав предложения и условия ещё предстоит определить."
+              }
+            ]
+          },
+          {
+            "heading": "Предметный разговор о следующем этапе",
+            "paragraphs": [
+              "Готовы показать текущую версию, объяснить продуктовую идею и обсудить вопросы дальнейшего развития. Возможные формы участия и партнёрства обсуждаем лично.",
+              "Нам интересен разговор с инвесторами и партнёрами, которым близка работа с интеллектуальной собственностью и профессиональными инструментами исследования."
+            ]
+          }
+        ],
+        "ctaLabel": "Обсудить развитие проекта"
+      }
+    }
+  },
+  "en": {
+    "pages": {
+      "home": {
+        "title": "BEOWNER — Brand Ownership Research",
+        "description": "BEOWNER is an early legaltech project exploring brand ownership through domain information, trademark records, disputes and archive references.",
+        "eyebrow": "BEOWNER · Legaltech · Early MVP",
+        "h1": "Look beyond the brand name",
+        "lead": "Research begins with a name. Domain information, trademark records and dispute materials add more to the picture. BEOWNER is an early MVP exploring how to connect these records while keeping their sources in view.",
+        "sections": [
+          {
+            "heading": "One name. Several histories.",
+            "paragraphs": [
+              "A trademark record, domain details and dispute materials may concern different people, companies and periods. Researching a brand means comparing those records and understanding the questions they leave open.",
+              "BEOWNER is taking shape around this task: making the research easier to follow and helping the reader return to the source behind each observation."
+            ]
+          },
+          {
+            "heading": "The records behind the research",
+            "paragraphs": [],
+            "items": [
+              {
+                "title": "Domains",
+                "text": "Domain information and references that provide a starting point for exploring a website and its history."
+              },
+              {
+                "title": "Trademarks",
+                "text": "Records and starting information about a mark, its listed owner and registration status."
+              },
+              {
+                "title": "Disputes and court materials",
+                "text": "Information to examine in relation to the parties, the subject of a dispute and relevant dates."
+              },
+              {
+                "title": "Archive references",
+                "text": "Another route into a website’s history through the saved pages that are available."
+              }
+            ]
+          },
+          {
+            "heading": "An early-stage project",
+            "paragraphs": [
+              "We are developing an approach to working with brand records. We want to understand which connections help a researcher and how to keep the basis for an observation visible alongside the questions that remain.",
+              "We welcome conversations with investors and partners about the current product and its direction."
+            ]
+          }
+        ],
+        "ctaLabel": "Discuss BEOWNER"
+      },
+      "approach": {
+        "title": "Trademark Search and Domain Research — BEOWNER",
+        "description": "An overview of BEOWNER’s approach to trademark search and domain research: sources, connections and open questions, with a fictional example.",
+        "eyebrow": "The BEOWNER approach",
+        "h1": "Follow the records behind a brand",
+        "lead": "A trademark search can be the starting point for a wider look at a brand and its domains. This overview explains BEOWNER’s approach to sources, possible connections and the questions that remain, using a fictional example.",
+        "sections": [
+          {
+            "heading": "Start with the question",
+            "paragraphs": [
+              "Research may begin with a brand name, a domain or a known trademark number. Keeping the starting information and the original question together gives the work a clear direction."
+            ],
+            "items": [
+              {
+                "title": "Keep the source",
+                "text": "A reference, date and context help the reader understand where a piece of information came from."
+              },
+              {
+                "title": "Compare the records",
+                "text": "Names, marks and dates offer points of comparison. A possible connection calls for a closer look at the source material."
+              },
+              {
+                "title": "Name the next question",
+                "text": "Research can lead to a specific next step: locate a document, clarify a party’s identity or check a registry entry."
+              }
+            ]
+          },
+          {
+            "heading": "A fictional example: a matching name",
+            "paragraphs": [
+              "Every detail in this example is invented. It does not describe a real brand, domain, company or dispute.",
+              "Imagine a sample dataset in which a trademark record lists one company, domain information names another, and a saved webpage contains a similar name. A separate dispute record mentions a further party.",
+              "The useful questions come next: do the names actually match, when does each record apply, who is identified in each source, and what supports a connection between them? This is the course of research we want to make easier to follow."
+            ]
+          },
+          {
+            "heading": "A website’s history can raise new questions",
+            "paragraphs": [
+              "An archive reference points to an available saved page. Its contents and date need to be checked in the archive itself, and the capture history may have gaps.",
+              "That material can support an observation about a page and suggest the next research step. Its significance in a particular dispute requires a separate assessment."
+            ]
+          },
+          {
+            "heading": "What makes research useful",
+            "paragraphs": [
+              "A reader should be able to find the original record, follow the basis for an observation and see what still needs checking. This is a guiding aim for BEOWNER’s development.",
+              "We welcome a conversation about the approach and the situations where it could help."
+            ]
+          }
+        ],
+        "ctaLabel": "Discuss the approach"
+      },
+      "investors": {
+        "title": "BEOWNER — An Early-Stage Legaltech Project",
+        "description": "Learn about BEOWNER’s early MVP, the product idea and questions for its next stage. We welcome conversations with investors and partners.",
+        "eyebrow": "For investors and partners",
+        "h1": "BEOWNER and the questions ahead",
+        "lead": "We are developing an early MVP for brand ownership research. The project focuses on domains, trademarks, dispute information and the sources that help researchers examine their connections.",
+        "sections": [
+          {
+            "heading": "What the MVP already includes",
+            "paragraphs": [
+              "The current MVP connects domain checks with a guided manual review of trademark records in official registers. An interactive research map shows the steps, observations and open questions. It also includes a section for court and dispute materials, plus archive references for exploring a website’s history."
+            ]
+          },
+          {
+            "heading": "The product hypothesis",
+            "paragraphs": [
+              "Researching a brand involves moving between different records and materials. Our hypothesis is that a connected view of this information could help researchers preserve the basis for their observations and make their next questions clearer.",
+              "BEOWNER is an early attempt to test that idea through a product."
+            ]
+          },
+          {
+            "heading": "What we need to understand next",
+            "paragraphs": [],
+            "items": [
+              {
+                "title": "Who needs this work most",
+                "text": "The professional situations in which brand research recurs and calls for a structured way to work with sources."
+              },
+              {
+                "title": "What makes the result useful",
+                "text": "The connections, explanations and references that help a user continue the research and check an observation."
+              },
+              {
+                "title": "How the business model could work",
+                "text": "Subscriptions and payment for individual checks are options we are considering for future development. The scope of the offering and its terms remain to be defined."
+              }
+            ]
+          },
+          {
+            "heading": "A conversation about the next stage",
+            "paragraphs": [
+              "We are ready to show the current version, explain the product idea and discuss the questions ahead. Possible forms of participation and partnership are a matter for a direct conversation.",
+              "We welcome investors and partners with an interest in intellectual property and professional research tools."
+            ]
+          }
+        ],
+        "ctaLabel": "Discuss the next stage"
+      }
+    }
+  }
+}
